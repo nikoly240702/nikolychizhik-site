@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/golos-text.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script type="module" src="/assets/js/site.js"></script>
+<meta name="metrika-id" content="113168634">
+<script>
+  window.ym = window.ym || function () {
+    (window.ym.a = window.ym.a || []).push(arguments);
+  };
+  window.ym.l = Date.now();
+  window.ym(113168634, "init", {
+    clickmap: false,
+    trackLinks: false,
+    webvisor: false,
+    disableYtm: true
+  });
+</script>
+<script async src="https://mc.yandex.ru/metrika/tag.js"></script>
+
+<title>Кабинет под один процесс — Николай Чижик</title>
+<meta name="description" content="Внутренний кабинет для заявок или заказов. Код и база остаются у вас.">
+</head>
+<body data-package="kabinet">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <!-- Свой набор иконок сайта услуг, сетка 24, линия 1,6. Рисует CSS-класс .ico. -->
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 16h5"/></symbol>
+  <symbol id="i-agent" viewBox="0 0 24 24"><rect x="3" y="3.5" width="8" height="6" rx="1.5"/><rect x="13" y="14.5" width="8" height="6" rx="1.5"/><path d="M7 9.5v4a4 4 0 0 0 4 4h2"/><path d="M11 15.5l2 2-2 2"/></symbol>
+  <symbol id="i-board" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M15 4v16"/><path d="M5.5 8h1.5M11.5 8h1.5M17.5 8h1.5M5.5 11.5h1.5M11.5 11.5h1.5"/></symbol>
+  <symbol id="i-change" viewBox="0 0 24 24"><path d="M4 8h14"/><path d="M15 5l3 3-3 3"/><path d="M20 16H6"/><path d="M9 13l-3 3 3 3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v15M8 20h8M5 7h14"/><path d="M5 7l-2.5 6h5z"/><path d="M19 7l-2.5 6h5z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M10.5 6H20M10.5 12H20M10.5 18H20"/><path d="M3.5 6l1.5 1.5L7.5 5M3.5 12l1.5 1.5L7.5 11M3.5 18l1.5 1.5L7.5 17"/></symbol>
+  <symbol id="i-proof" viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 20v-7M12 20V7M17 20v-4"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l4.2-1L19 8.2a2.1 2.1 0 0 0-3-3L5.2 16z"/><path d="M14 7.2l2.8 2.8"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11h-9l-5 4v-4H4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+  <symbol id="i-done" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8 12.5l3 3 5-6"/></symbol>
+  <symbol id="i-tasks" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 7v4M6 15v-4h12v4"/><rect x="4" y="15" width="4" height="5" rx="1"/><rect x="16" y="15" width="4" height="5" rx="1"/></symbol>
+  <symbol id="i-personal" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4-2.5 7-7 10-4.5-3-7-6-7-10V6z"/><circle cx="12" cy="10" r="1.5"/><path d="M12 11.5v3"/></symbol>
+  <symbol id="i-ownership" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="4" rx="1"/><path d="M5.5 8v11a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1V8M10 12h4"/></symbol>
+  <symbol id="i-payment" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h3"/></symbol>
+</svg>
+
+<header class="header">
+  <div class="wrap">
+    <a class="header__name" href="/">Николай Чижик</a>
+    <nav class="header__nav" aria-label="Разделы">
+      <a href="/#pakety">Пакеты</a>
+      <a href="/kejsy/">Кейсы</a>
+      <a href="/#voprosy">Вопросы</a>
+      <a class="btn btn--small" href="/zayavka/">Описать задачу</a>
+    </nav>
+    <a class="btn btn--small header__cta-mobile" href="/zayavka/">Описать задачу</a>
+  </div>
+</header>
+
+
+<main data-package="kabinet">
+  <div class="pkg-band">
+    <div class="wrap grid pkg-hero">
+      <div class="pkg-hero__text">
+        <a class="back small" href="/#pakety">← Все пакеты</a>
+        <p class="price">от&nbsp;10&nbsp;рабочих дней · от&nbsp;60&nbsp;000&nbsp;₽</p>
+        <h1>Заявки и заказы — в одном кабинете вместо таблиц и чатов</h1>
+        <p class="lead measure"><b>Для кого.</b> Компания на&nbsp;<span class="nowrap">10–50&nbsp;человек</span>, у которой процесс живёт в таблицах и мессенджерах, а статус заказа приходится спрашивать.</p>
+      </div>
+      <div class="pkg-hero__media pkg-hero__media--screen">
+<div class="mframe" role="img" aria-label="Доска заявок по статусам. Демо" data-demo>
+  <div class="win mf-board">
+    <div class="win__bar"><span class="win__dots"><i></i><i></i><i></i></span>Заявки</div>
+    <div class="board">
+      <div class="board__col"><span>Новые <em>2</em></span>
+        <div class="card-mini"><b>Пример Опт</b>48&nbsp;600&nbsp;₽<br><span class="chip chip--new">новая</span></div>
+        <div class="card-mini"><b>Север Опт</b>31&nbsp;450&nbsp;₽</div>
+      </div>
+      <div class="board__col"><span>В работе <em>2</em></span>
+        <div class="card-mini"><b>Тест Сервис</b>96&nbsp;000&nbsp;₽<br><span class="chip chip--wait">ждём оплату</span></div>
+        <div class="card-mini"><b>ИП Образцов</b>12&nbsp;300&nbsp;₽</div>
+      </div>
+      <div class="board__col"><span>Отгружено <em>1</em></span>
+        <div class="card-mini"><b>Пример Трейд</b>7&nbsp;900&nbsp;₽<br><span class="chip chip--ok">закрыта</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <dl class="facts">
+      <div><dt>Цена</dt><dd><span class="price">от&nbsp;60&nbsp;000&nbsp;₽</span></dd></div>
+      <div><dt>Срок</dt><dd><span class="price">от&nbsp;10&nbsp;рабочих дней</span><span class="small muted">с момента, когда мы согласовали список сценариев и я получил данные</span></dd></div>
+      <div><dt>После сдачи</dt><dd>14&nbsp;дней исправления ошибок</dd></div>
+      <div class="facts__act"><a class="btn" href="/zayavka/?paket=kabinet">Описать задачу</a><span class="small muted">Вы работаете напрямую со мной</span></div>
+    </dl>
+
+    <div class="spec spec--last">
+      <section class="spec__row">
+        <h2><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Что входит</h2>
+        <div class="spec__body">
+          <ul class="list">
+            <li>Один процесс, до&nbsp;3&nbsp;ролей, до&nbsp;5&nbsp;экранов: список, карточка, доска статусов, отчёт, настройки.</li>
+            <li>Перенос данных из вашей таблицы.</li>
+            <li>Уведомления в Telegram или на почту.</li>
+            <li>Один документ, который собирается из карточки.</li>
+            <li>Размещение на вашем сервере или на моём.</li>
+            <li>Инструкция, видеоразбор и 14&nbsp;дней исправления ошибок.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="spec__row">
+        <h2><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg>Что не входит</h2>
+        <div class="spec__body">
+          <ul class="list">
+            <li>Интеграции с&nbsp;1С, телефонией и банками.</li>
+            <li>Мобильное приложение.</li>
+            <li>Второй процесс.</li>
+            <li>Поддержка после 14&nbsp;дней — отдельной договорённостью.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="spec__row">
+        <h2><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg>Срок</h2>
+        <div class="spec__body"><p>От&nbsp;10&nbsp;рабочих дней. Считается с момента, когда мы согласовали список сценариев и я получил данные.</p></div>
+      </section>
+      <section class="spec__row">
+        <h2><svg class="ico" aria-hidden="true"><use href="#i-list"/></svg>Как принимаем</h2>
+        <div class="spec__body"><p>До начала записываем <span class="nowrap">10–15&nbsp;сценариев</span> вида «сотрудник делает — видит». Работа сдана, когда пройдены все.</p></div>
+      </section>
+      <section class="spec__row">
+        <h2><svg class="ico" aria-hidden="true"><use href="#i-ownership"/></svg>Что остаётся у вас</h2>
+        <div class="spec__body"><p>Работающий кабинет, доступы администратора, код и база.</p></div>
+      </section>
+      <section class="spec__row">
+        <h2><svg class="ico" aria-hidden="true"><use href="#i-payment"/></svg>Оплата</h2>
+        <div class="spec__body"><p>Частями: на старте, после показа рабочего прототипа и после приёмки.</p></div>
+      </section>
+      <section class="spec__row">
+        <h2><svg class="ico" aria-hidden="true"><use href="#i-proof"/></svg>Чем доказано</h2>
+        <div class="spec__body">
+          <p>Собственные приложения: веб-сервис с ботом (<b>966&nbsp;автотестов</b>), платформа с приёмом оплаты (<b>31&nbsp;выпуск</b>, <b>2&nbsp;297&nbsp;автотестов</b>), сервис мониторинга закупок (около <b>100&nbsp;пользователей</b> в бете).</p>
+          <p><a href="/demo/kabinet/">Посмотреть демо кабинета</a></p>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <section class="cta-band">
+    <div class="wrap grid">
+      <div class="cta-band__text">
+        <h2>Опишите задачу — отвечу письменно</h2>
+        <p class="lead muted">Пакет «Кабинет под один процесс» уже будет в первой строке сообщения.</p>
+      </div>
+      <div class="cta-band__act"><a class="btn btn--light btn--wide-mobile" href="/zayavka/?paket=kabinet">Описать задачу</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div>
+      <p class="footer__name">Николай Чижик</p>
+      <p class="muted">Сайт не&nbsp;собирает контакты и&nbsp;ответы на&nbsp;вопросы заявки.</p>
+    </div>
+    <ul>
+      <li><a href="https://t.me/nikolai_chizhik">Telegram @nikolai_chizhik</a></li>
+      <li><a href="mailto:nikoly.chizhik@gmail.com">Почта</a></li>
+      <li><a href="/privacy/">Приватность</a></li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,433 @@
+{
+  "managers": {
+    "testov": "Тестов Д.",
+    "maketova": "Макетова С.",
+    "probin": "Пробин А."
+  },
+  "catalog": [
+    {"name": "Короб архивный", "unit": "шт.", "priceKopecks": 38900},
+    {"name": "Плёнка упаковочная", "unit": "шт.", "priceKopecks": 60000},
+    {"name": "Пакет крафтовый, уп. 100 шт.", "unit": "уп.", "priceKopecks": 61500},
+    {"name": "Лента упаковочная", "unit": "шт.", "priceKopecks": 24600},
+    {"name": "Перчатки нитриловые, уп. 100 шт.", "unit": "уп.", "priceKopecks": 125000},
+    {"name": "Маска медицинская, уп. 50 шт.", "unit": "уп.", "priceKopecks": 59000},
+    {"name": "Салфетки безворсовые для протирки оборудования, короб 20 упаковок", "unit": "шт.", "priceKopecks": 280000},
+    {"name": "Контейнер для хранения расходных материалов", "unit": "шт.", "priceKopecks": 320000},
+    {"name": "Маркер для маркировки коробов", "unit": "шт.", "priceKopecks": 16000},
+    {"name": "Бумага для этикеток, уп. 100 листов", "unit": "уп.", "priceKopecks": 158000},
+    {"name": "Бахилы, уп. 100 пар", "unit": "уп.", "priceKopecks": 11750},
+    {"name": "Салфетки спиртовые, уп. 100 шт.", "unit": "уп.", "priceKopecks": 23800}
+  ],
+  "orders": [
+    {
+      "number": 25, "buyer": "komplekt", "manager": "probin", "daysAgo": 20,
+      "items": [
+        {"name": "Салфетки безворсовые для протирки оборудования, короб 20 упаковок", "unit": "шт.", "priceKopecks": 280000, "quantity": 15},
+        {"name": "Салфетки спиртовые, уп. 100 шт.", "unit": "уп.", "priceKopecks": 23800, "quantity": 45}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 19, "author": "probin", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 18, "author": "probin", "from": "work", "to": "payment"},
+        {"kind": "status", "daysAgo": 16, "author": "probin", "from": "payment", "to": "shipped"},
+        {"kind": "status", "daysAgo": 13, "author": "probin", "from": "shipped", "to": "closed"}
+      ]
+    },
+    {
+      "number": 26, "buyer": "obraztsov", "manager": "testov", "daysAgo": 18,
+      "items": [
+        {"name": "Короб архивный", "unit": "шт.", "priceKopecks": 38900, "quantity": 14},
+        {"name": "Плёнка упаковочная", "unit": "шт.", "priceKopecks": 60000, "quantity": 10}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 16, "author": "testov", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 15, "author": "testov", "from": "work", "to": "payment"},
+        {"kind": "status", "daysAgo": 10, "author": "testov", "from": "payment", "to": "shipped"},
+        {"kind": "status", "daysAgo": 8, "author": "testov", "from": "shipped", "to": "closed"}
+      ]
+    },
+    {
+      "number": 27, "buyer": "postavka", "manager": "maketova", "daysAgo": 16,
+      "items": [
+        {"name": "Бумага для этикеток, уп. 100 листов", "unit": "уп.", "priceKopecks": 158000, "quantity": 12},
+        {"name": "Маркер для маркировки коробов", "unit": "шт.", "priceKopecks": 16000, "quantity": 24}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 14, "author": "maketova", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 11, "author": "maketova", "from": "work", "to": "payment"},
+        {"kind": "status", "daysAgo": 8, "author": "maketova", "from": "payment", "to": "shipped"},
+        {"kind": "status", "daysAgo": 6, "author": "maketova", "from": "shipped", "to": "closed"},
+        {"kind": "comment", "daysAgo": 6, "author": "maketova", "text": "Получение подтверждено"}
+      ]
+    },
+    {
+      "number": 28, "buyer": "treyd", "manager": "probin", "daysAgo": 13,
+      "items": [
+        {"name": "Пакет крафтовый, уп. 100 шт.", "unit": "уп.", "priceKopecks": 61500, "quantity": 25},
+        {"name": "Лента упаковочная", "unit": "шт.", "priceKopecks": 24600, "quantity": 49}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 12, "author": "probin", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 10, "author": "probin", "from": "work", "to": "payment"},
+        {"kind": "status", "daysAgo": 9, "author": "probin", "from": "payment", "to": "shipped"},
+        {"kind": "status", "daysAgo": 7, "author": "probin", "from": "shipped", "to": "closed"}
+      ]
+    },
+    {
+      "number": 29, "buyer": "postavka", "manager": "probin", "daysAgo": 11,
+      "items": [
+        {"name": "Плёнка упаковочная", "unit": "шт.", "priceKopecks": 60000, "quantity": 20},
+        {"name": "Маркер для маркировки коробов", "unit": "шт.", "priceKopecks": 16000, "quantity": 14},
+        {"name": "Бумага для этикеток, уп. 100 листов", "unit": "уп.", "priceKopecks": 158000, "quantity": 12}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 11, "author": "probin", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 9, "author": "probin", "from": "work", "to": "payment"},
+        {"kind": "status", "daysAgo": 8, "author": "probin", "from": "payment", "to": "shipped"},
+        {"kind": "status", "daysAgo": 5, "author": "probin", "from": "shipped", "to": "closed"}
+      ]
+    },
+    {
+      "number": 30, "buyer": "opt", "manager": "testov", "daysAgo": 11,
+      "items": [
+        {"name": "Перчатки нитриловые, уп. 100 шт.", "unit": "уп.", "priceKopecks": 125000, "quantity": 35},
+        {"name": "Бахилы, уп. 100 пар", "unit": "уп.", "priceKopecks": 11750, "quantity": 51}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 9, "author": "testov", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 8, "author": "testov", "from": "work", "to": "payment"},
+        {"kind": "status", "daysAgo": 5, "author": "testov", "from": "payment", "to": "shipped"},
+        {"kind": "status", "daysAgo": 4, "author": "testov", "from": "shipped", "to": "closed"}
+      ]
+    },
+    {
+      "number": 31, "buyer": "sever", "manager": "maketova", "daysAgo": 10,
+      "items": [
+        {"name": "Короб архивный", "unit": "шт.", "priceKopecks": 38900, "quantity": 42},
+        {"name": "Салфетки безворсовые для протирки оборудования, короб 20 упаковок", "unit": "шт.", "priceKopecks": 280000, "quantity": 9}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 9, "author": "maketova", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 6, "author": "maketova", "from": "work", "to": "payment"},
+        {"kind": "status", "daysAgo": 5, "author": "maketova", "from": "payment", "to": "shipped"},
+        {"kind": "status", "daysAgo": 2, "author": "maketova", "from": "shipped", "to": "closed"}
+      ]
+    },
+    {
+      "number": 32, "buyer": "obraztsova", "manager": "probin", "daysAgo": 8,
+      "items": [
+        {"name": "Лента упаковочная", "unit": "шт.", "priceKopecks": 24600, "quantity": 20},
+        {"name": "Бахилы, уп. 100 пар", "unit": "уп.", "priceKopecks": 11750, "quantity": 25}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 7, "author": "probin", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 6, "author": "probin", "from": "work", "to": "payment"},
+        {"kind": "status", "daysAgo": 4, "author": "probin", "from": "payment", "to": "shipped"},
+        {"kind": "status", "daysAgo": 2, "author": "probin", "from": "shipped", "to": "closed"}
+      ]
+    },
+    {
+      "number": 33, "buyer": "opt", "manager": "maketova", "daysAgo": 7,
+      "items": [
+        {"name": "Перчатки нитриловые, уп. 100 шт.", "unit": "уп.", "priceKopecks": 125000, "quantity": 8},
+        {"name": "Маска медицинская, уп. 50 шт.", "unit": "уп.", "priceKopecks": 59000, "quantity": 32}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 5, "author": "maketova", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 4, "author": "maketova", "from": "work", "to": "payment"},
+        {"kind": "status", "daysAgo": 1, "author": "maketova", "from": "payment", "to": "shipped"}
+      ]
+    },
+    {
+      "number": 34, "buyer": "treyd", "manager": "testov", "daysAgo": 6,
+      "items": [
+        {"name": "Короб архивный", "unit": "шт.", "priceKopecks": 38900, "quantity": 34},
+        {"name": "Контейнер для хранения расходных материалов", "unit": "шт.", "priceKopecks": 320000, "quantity": 8}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 6, "author": "testov", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 4, "author": "testov", "from": "work", "to": "payment"},
+        {"kind": "status", "daysAgo": 1, "author": "testov", "from": "payment", "to": "shipped"}
+      ]
+    },
+    {
+      "number": 35, "buyer": "sever", "manager": "probin", "daysAgo": 6,
+      "items": [
+        {"name": "Короб архивный", "unit": "шт.", "priceKopecks": 38900, "quantity": 65},
+        {"name": "Плёнка упаковочная", "unit": "шт.", "priceKopecks": 60000, "quantity": 15},
+        {"name": "Лента упаковочная", "unit": "шт.", "priceKopecks": 24600, "quantity": 30}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 4, "author": "probin", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 1, "author": "probin", "from": "work", "to": "payment"}
+      ]
+    },
+    {
+      "number": 36, "buyer": "obraztsova", "manager": "probin", "daysAgo": 6,
+      "items": [
+        {"name": "Пакет крафтовый, уп. 100 шт.", "unit": "уп.", "priceKopecks": 61500, "quantity": 16},
+        {"name": "Бумага для этикеток, уп. 100 листов", "unit": "уп.", "priceKopecks": 158000, "quantity": 3}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 4, "author": "probin", "from": "new", "to": "work"}
+      ]
+    },
+    {
+      "number": 37, "buyer": "sever", "manager": "maketova", "daysAgo": 6,
+      "items": [
+        {"name": "Контейнер для хранения расходных материалов", "unit": "шт.", "priceKopecks": 320000, "quantity": 7},
+        {"name": "Маркер для маркировки коробов", "unit": "шт.", "priceKopecks": 16000, "quantity": 32}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 1, "author": "maketova", "from": "new", "to": "work"}
+      ]
+    },
+    {
+      "number": 38, "buyer": "komplekt", "manager": "testov", "daysAgo": 5,
+      "items": [
+        {"name": "Маска медицинская, уп. 50 шт.", "unit": "уп.", "priceKopecks": 59000, "quantity": 80},
+        {"name": "Салфетки спиртовые, уп. 100 шт.", "unit": "уп.", "priceKopecks": 23800, "quantity": 65}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 5, "author": "testov", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 4, "author": "testov", "from": "work", "to": "payment"},
+        {"kind": "status", "daysAgo": 4, "author": "testov", "from": "payment", "to": "shipped"},
+        {"kind": "status", "daysAgo": 2, "author": "testov", "from": "shipped", "to": "closed"}
+      ]
+    },
+    {
+      "number": 39, "buyer": "servis", "manager": "probin", "daysAgo": 5,
+      "items": [
+        {"name": "Контейнер для хранения расходных материалов", "unit": "шт.", "priceKopecks": 320000, "quantity": 12},
+        {"name": "Маркер для маркировки коробов", "unit": "шт.", "priceKopecks": 16000, "quantity": 24}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 5, "author": "probin", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 4, "author": "probin", "from": "work", "to": "payment"},
+        {"kind": "status", "daysAgo": 2, "author": "probin", "from": "payment", "to": "shipped"}
+      ]
+    },
+    {
+      "number": 40, "buyer": "servis", "manager": "maketova", "daysAgo": 5,
+      "items": [
+        {"name": "Салфетки безворсовые для протирки оборудования, короб 20 упаковок", "unit": "шт.", "priceKopecks": 280000, "quantity": 12},
+        {"name": "Контейнер для хранения расходных материалов", "unit": "шт.", "priceKopecks": 320000, "quantity": 9}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 3, "author": "maketova", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 0, "author": "maketova", "from": "work", "to": "payment"}
+      ]
+    },
+    {
+      "number": 41, "buyer": "treyd", "manager": "testov", "daysAgo": 5,
+      "items": [
+        {"name": "Бумага для этикеток, уп. 100 листов", "unit": "уп.", "priceKopecks": 158000, "quantity": 7},
+        {"name": "Маркер для маркировки коробов", "unit": "шт.", "priceKopecks": 16000, "quantity": 24}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 4, "author": "testov", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 4, "author": "testov", "from": "work", "to": "payment"}
+      ]
+    },
+    {
+      "number": 42, "buyer": "obraztsov", "manager": "maketova", "daysAgo": 5,
+      "items": [
+        {"name": "Перчатки нитриловые, уп. 100 шт.", "unit": "уп.", "priceKopecks": 125000, "quantity": 8},
+        {"name": "Маска медицинская, уп. 50 шт.", "unit": "уп.", "priceKopecks": 59000, "quantity": 16}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 4, "author": "maketova", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 2, "author": "maketova", "from": "work", "to": "payment"},
+        {"kind": "comment", "daysAgo": 2, "author": "maketova", "text": "Счёт отправлен"}
+      ]
+    },
+    {
+      "number": 43, "buyer": "opt", "manager": "testov", "daysAgo": 5,
+      "items": [
+        {"name": "Маска медицинская, уп. 50 шт.", "unit": "уп.", "priceKopecks": 59000, "quantity": 90},
+        {"name": "Бахилы, уп. 100 пар", "unit": "уп.", "priceKopecks": 11750, "quantity": 35}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 1, "author": "testov", "from": "new", "to": "work"},
+        {"kind": "comment", "daysAgo": 1, "author": "testov", "text": "Уточнили количество упаковок"}
+      ]
+    },
+    {
+      "number": 44, "buyer": "servis", "manager": "maketova", "daysAgo": 4,
+      "items": [
+        {"name": "Салфетки безворсовые для протирки оборудования, короб 20 упаковок", "unit": "шт.", "priceKopecks": 280000, "quantity": 9},
+        {"name": "Контейнер для хранения расходных материалов", "unit": "шт.", "priceKopecks": 320000, "quantity": 7}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 3, "author": "maketova", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 2, "author": "maketova", "from": "work", "to": "payment"},
+        {"kind": "status", "daysAgo": 2, "author": "maketova", "from": "payment", "to": "shipped"},
+        {"kind": "status", "daysAgo": 1, "author": "maketova", "from": "shipped", "to": "closed"}
+      ]
+    },
+    {
+      "number": 45, "buyer": "sever", "manager": "maketova", "daysAgo": 4,
+      "items": [
+        {"name": "Пакет крафтовый, уп. 100 шт.", "unit": "уп.", "priceKopecks": 61500, "quantity": 18},
+        {"name": "Бумага для этикеток, уп. 100 листов", "unit": "уп.", "priceKopecks": 158000, "quantity": 12}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 4, "author": "maketova", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 3, "author": "maketova", "from": "work", "to": "payment"},
+        {"kind": "status", "daysAgo": 2, "author": "maketova", "from": "payment", "to": "shipped"},
+        {"kind": "comment", "daysAgo": 2, "author": "maketova", "text": "Накладная приложена к грузу"}
+      ]
+    },
+    {
+      "number": 46, "buyer": "obraztsova", "manager": "testov", "daysAgo": 4,
+      "items": [
+        {"name": "Салфетки спиртовые, уп. 100 шт.", "unit": "уп.", "priceKopecks": 23800, "quantity": 22},
+        {"name": "Бахилы, уп. 100 пар", "unit": "уп.", "priceKopecks": 11750, "quantity": 30}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 4, "author": "testov", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 2, "author": "testov", "from": "work", "to": "payment"},
+        {"kind": "status", "daysAgo": 2, "author": "testov", "from": "payment", "to": "shipped"}
+      ]
+    },
+    {
+      "number": 47, "buyer": "servis", "manager": "probin", "daysAgo": 4,
+      "items": [
+        {"name": "Салфетки безворсовые для протирки оборудования, короб 20 упаковок", "unit": "шт.", "priceKopecks": 280000, "quantity": 8},
+        {"name": "Бумага для этикеток, уп. 100 листов", "unit": "уп.", "priceKopecks": 158000, "quantity": 5}
+      ],
+      "history": []
+    },
+    {
+      "number": 48, "buyer": "treyd", "manager": "probin", "daysAgo": 3,
+      "items": [
+        {"name": "Короб архивный", "unit": "шт.", "priceKopecks": 38900, "quantity": 48},
+        {"name": "Лента упаковочная", "unit": "шт.", "priceKopecks": 24600, "quantity": 40}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 2, "author": "probin", "from": "new", "to": "work"}
+      ]
+    },
+    {
+      "number": 49, "buyer": "postavka", "manager": "probin", "daysAgo": 2,
+      "items": [
+        {"name": "Плёнка упаковочная", "unit": "шт.", "priceKopecks": 60000, "quantity": 24},
+        {"name": "Лента упаковочная", "unit": "шт.", "priceKopecks": 24600, "quantity": 38}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 2, "author": "probin", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 1, "author": "probin", "from": "work", "to": "payment"},
+        {"kind": "status", "daysAgo": 0, "author": "probin", "from": "payment", "to": "shipped"},
+        {"kind": "comment", "daysAgo": 0, "author": "probin", "text": "Груз передан перевозчику"}
+      ]
+    },
+    {
+      "number": 50, "buyer": "komplekt", "manager": "testov", "daysAgo": 2,
+      "items": [
+        {"name": "Бахилы, уп. 100 пар", "unit": "уп.", "priceKopecks": 11750, "quantity": 14},
+        {"name": "Маска медицинская, уп. 50 шт.", "unit": "уп.", "priceKopecks": 59000, "quantity": 20}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 2, "author": "testov", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 0, "author": "testov", "from": "work", "to": "payment"},
+        {"kind": "comment", "daysAgo": 0, "author": "testov", "text": "Счёт отправлен в бухгалтерию"}
+      ]
+    },
+    {
+      "number": 51, "buyer": "postavka", "manager": "maketova", "daysAgo": 2,
+      "items": [
+        {"name": "Плёнка упаковочная", "unit": "шт.", "priceKopecks": 60000, "quantity": 22},
+        {"name": "Лента упаковочная", "unit": "шт.", "priceKopecks": 24600, "quantity": 34}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 0, "author": "maketova", "from": "new", "to": "work"},
+        {"kind": "comment", "daysAgo": 0, "author": "maketova", "text": "Согласовали адрес склада"}
+      ]
+    },
+    {
+      "number": 52, "buyer": "komplekt", "manager": "testov", "daysAgo": 2,
+      "items": [
+        {"name": "Салфетки спиртовые, уп. 100 шт.", "unit": "уп.", "priceKopecks": 23800, "quantity": 50},
+        {"name": "Перчатки нитриловые, уп. 100 шт.", "unit": "уп.", "priceKopecks": 125000, "quantity": 25}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 1, "author": "testov", "from": "new", "to": "work"}
+      ]
+    },
+    {
+      "number": 53, "buyer": "obraztsova", "manager": "maketova", "daysAgo": 2,
+      "items": [
+        {"name": "Маркер для маркировки коробов", "unit": "шт.", "priceKopecks": 16000, "quantity": 18},
+        {"name": "Пакет крафтовый, уп. 100 шт.", "unit": "уп.", "priceKopecks": 61500, "quantity": 24}
+      ],
+      "history": []
+    },
+    {
+      "number": 54, "buyer": "postavka", "manager": "testov", "daysAgo": 1,
+      "items": [
+        {"name": "Короб архивный", "unit": "шт.", "priceKopecks": 38900, "quantity": 35},
+        {"name": "Плёнка упаковочная", "unit": "шт.", "priceKopecks": 60000, "quantity": 12}
+      ],
+      "history": []
+    },
+    {
+      "number": 55, "buyer": "komplekt", "manager": "probin", "daysAgo": 1,
+      "items": [
+        {"name": "Бахилы, уп. 100 пар", "unit": "уп.", "priceKopecks": 11750, "quantity": 40},
+        {"name": "Салфетки спиртовые, уп. 100 шт.", "unit": "уп.", "priceKopecks": 23800, "quantity": 20}
+      ],
+      "history": [
+        {"kind": "comment", "daysAgo": 1, "author": "probin", "text": "Клиент просит отгрузку до пятницы"}
+      ]
+    },
+    {
+      "number": 56, "buyer": "treyd", "manager": "testov", "daysAgo": 1,
+      "items": [
+        {"name": "Бумага для этикеток, уп. 100 листов", "quantity": 5, "unit": "уп.", "priceKopecks": 158000}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 1, "author": "testov", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 1, "author": "testov", "from": "work", "to": "payment"},
+        {"kind": "status", "daysAgo": 1, "author": "testov", "from": "payment", "to": "shipped"},
+        {"kind": "status", "daysAgo": 0, "author": "testov", "from": "shipped", "to": "closed"}
+      ]
+    },
+    {
+      "number": 57, "buyer": "obraztsov", "manager": "maketova", "daysAgo": 0,
+      "items": [
+        {"name": "Пакет крафтовый, уп. 100 шт.", "quantity": 10, "unit": "уп.", "priceKopecks": 61500},
+        {"name": "Лента упаковочная", "quantity": 25, "unit": "шт.", "priceKopecks": 24600}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 0, "author": "maketova", "from": "new", "to": "work"}
+      ]
+    },
+    {
+      "number": 58, "buyer": "servis", "manager": "probin", "daysAgo": 0,
+      "items": [
+        {"name": "Салфетки безворсовые для протирки оборудования, короб 20 упаковок", "quantity": 20, "unit": "шт.", "priceKopecks": 280000},
+        {"name": "Контейнер для хранения расходных материалов", "quantity": 10, "unit": "шт.", "priceKopecks": 320000},
+        {"name": "Маркер для маркировки коробов", "quantity": 50, "unit": "шт.", "priceKopecks": 16000}
+      ],
+      "history": [
+        {"kind": "status", "daysAgo": 0, "author": "probin", "from": "new", "to": "work"},
+        {"kind": "status", "daysAgo": 0, "author": "probin", "from": "work", "to": "payment"}
+      ]
+    },
+    {
+      "number": 59, "buyer": "sever", "manager": "maketova", "daysAgo": 0,
+      "items": [
+        {"name": "Короб архивный", "quantity": 50, "unit": "шт.", "priceKopecks": 38900},
+        {"name": "Плёнка упаковочная", "quantity": 20, "unit": "шт.", "priceKopecks": 60000}
+      ],
+      "history": []
+    },
+    {
+      "number": 60, "buyer": "opt", "manager": "testov", "daysAgo": 0,
+      "items": [
+        {"name": "Перчатки нитриловые, уп. 100 шт.", "quantity": 20, "unit": "уп.", "priceKopecks": 125000},
+        {"name": "Маска медицинская, уп. 50 шт.", "quantity": 40, "unit": "уп.", "priceKopecks": 59000}
+      ],
+      "history": []
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "seller": {
+    "name": "ООО «Демо Снаб»",
+    "inn": "0000000000",
+    "kpp": "000000000",
+    "address": "г. Москва, ул. Примерная, д. 1",
+    "bank": "АО «Банк Пример»",
+    "bik": "000000000",
+    "correspondentAccount": "00000000000000000000",
+    "account": "00000000000000000000",
+    "director": "Примеров П. П.",
+    "accountant": "Примерова А. А."
+  },
+  "buyers": {
+    "sever": { "name": "ООО «Север Опт»", "inn": "0000000000", "kpp": "000000000", "address": "г. Москва, ул. Примерная, д. 2" },
+    "obraztsov": { "name": "ИП Образцов", "inn": "000000000000", "address": "г. Москва, ул. Примерная, д. 3" },
+    "opt": { "name": "ООО «Пример Опт»", "inn": "0000000000", "kpp": "000000000", "address": "г. Москва, ул. Примерная, д. 4" },
+    "servis": { "name": "ООО «Тест Сервис»", "inn": "0000000000", "kpp": "000000000", "address": "г. Москва, ул. Примерная, д. 5" },
+    "treyd": { "name": "ООО «Пример Трейд»", "inn": "0000000000", "kpp": "000000000", "address": "г. Москва, ул. Примерная, д. 6" },
+    "komplekt": { "name": "ООО «Тест Комплект»", "inn": "0000000000", "kpp": "000000000", "address": "г. Москва, ул. Примерная, д. 7" },
+    "postavka": { "name": "ООО «Демо Поставка»", "inn": "0000000000", "kpp": "000000000", "address": "г. Москва, ул. Примерная, д. 8" },
+    "obraztsova": { "name": "ИП Образцова", "inn": "000000000000", "address": "г. Москва, ул. Примерная, д. 9" }
+  },
+  "deals": [
+    { "number": 15, "buyer": "sever", "date": "2027-01-11", "items": [
+      { "name": "Короб архивный", "quantity": 50, "unit": "шт.", "priceKopecks": 38900 },
+      { "name": "Плёнка упаковочная", "quantity": 20, "unit": "шт.", "priceKopecks": 60000 }
+    ] },
+    { "number": 16, "buyer": "obraztsov", "date": "2027-01-11", "items": [
+      { "name": "Пакет крафтовый, уп. 100 шт.", "quantity": 10, "unit": "уп.", "priceKopecks": 61500 },
+      { "name": "Лента упаковочная", "quantity": 25, "unit": "шт.", "priceKopecks": 24600 }
+    ] },
+    { "number": 17, "buyer": "opt", "date": "2027-01-12", "items": [
+      { "name": "Перчатки нитриловые, уп. 100 шт.", "quantity": 20, "unit": "уп.", "priceKopecks": 125000 },
+      { "name": "Маска медицинская, уп. 50 шт.", "quantity": 40, "unit": "уп.", "priceKopecks": 59000 }
+    ] },
+    { "number": 18, "buyer": "servis", "date": "2027-01-12", "items": [
+      { "name": "Салфетки безворсовые для протирки оборудования, короб 20 упаковок", "quantity": 20, "unit": "шт.", "priceKopecks": 280000 },
+      { "name": "Контейнер для хранения расходных материалов", "quantity": 10, "unit": "шт.", "priceKopecks": 320000 },
+      { "name": "Маркер для маркировки коробов", "quantity": 50, "unit": "шт.", "priceKopecks": 16000 }
+    ] },
+    { "number": 19, "buyer": "treyd", "date": "2027-01-13", "items": [
+      { "name": "Бумага для этикеток, уп. 100 листов", "quantity": 5, "unit": "уп.", "priceKopecks": 158000 }
+    ] },
+    { "number": 20, "buyer": "komplekt", "date": "2027-01-13", "items": [
+      { "name": "Папка для документов", "quantity": 30, "unit": "шт.", "priceKopecks": 38570 },
+      { "name": "Файл для документов, уп. 100 шт.", "quantity": 2, "unit": "уп.", "priceKopecks": 62545 }
+    ] },
+    { "number": 21, "buyer": "postavka", "date": "2027-01-14", "items": [
+      { "name": "Коврик для рабочего стола", "quantity": 13, "unit": "шт.", "priceKopecks": 93760 },
+      { "name": "Стяжка кабельная, уп. 50 шт.", "quantity": 8, "unit": "уп.", "priceKopecks": 20442 }
+    ] },
+    { "number": 22, "buyer": "obraztsova", "date": "2027-01-14", "items": [
+      { "name": "Пакет с застёжкой, уп. 100 шт.", "quantity": 17, "unit": "уп.", "priceKopecks": 44000 }
+    ] },
+    { "number": 23, "buyer": "opt", "date": "2027-01-15", "items": [
+      { "name": "Перчатки нитриловые, уп. 100 шт.", "quantity": 8, "unit": "уп.", "priceKopecks": 125000 },
+      { "name": "Маска медицинская, уп. 50 шт.", "quantity": 11, "unit": "уп.", "priceKopecks": 59000 },
+      { "name": "Контейнер для хранения расходных материалов", "quantity": 2, "unit": "шт.", "priceKopecks": 320000 },
+      { "name": "Маркер для маркировки коробов", "quantity": 15, "unit": "шт.", "priceKopecks": 16000 }
+    ] },
+    { "number": 24, "buyer": "servis", "date": "2027-01-15", "items": [
+      { "name": "Контейнер для хранения расходных материалов", "quantity": 250, "unit": "шт.", "priceKopecks": 920015 }
+    ] }
+  ]
+}

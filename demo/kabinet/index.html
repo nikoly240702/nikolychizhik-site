@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/golos-text.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script type="module" src="/assets/js/site.js"></script>
+<meta name="metrika-id" content="113168634">
+<script>
+  window.ym = window.ym || function () {
+    (window.ym.a = window.ym.a || []).push(arguments);
+  };
+  window.ym.l = Date.now();
+  window.ym(113168634, "init", {
+    clickmap: false,
+    trackLinks: false,
+    webvisor: false,
+    disableYtm: true
+  });
+</script>
+<script async src="https://mc.yandex.ru/metrika/tag.js"></script>
+
+<title>Демо: кабинет заявок — Николай Чижик</title>
+<meta name="description" content="Демо кабинета оптовой компании: заявки, доска статусов и отчёт за неделю.">
+<script type="module" src="/assets/js/demo/kabinet.js"></script>
+</head>
+<body>
+<div class="notice-banner">
+  <div class="wrap">Демо на вымышленных данных. Это не работа для клиента.</div>
+</div>
+<header class="header">
+  <div class="wrap">
+    <a class="header__name" href="/">Николай Чижик</a>
+    <nav class="header__nav" aria-label="Разделы">
+      <a href="/#pakety">Пакеты</a>
+      <a href="/kejsy/">Кейсы</a>
+      <a href="/#voprosy">Вопросы</a>
+      <a class="btn btn--small" href="/zayavka/">Описать задачу</a>
+    </nav>
+    <a class="btn btn--small header__cta-mobile" href="/zayavka/">Описать задачу</a>
+  </div>
+</header>
+
+
+<main data-demo>
+  <div class="demo-intro band-tint">
+    <div class="wrap">
+      <a class="small" href="/kabinet/">← Пакет «Кабинет под один процесс»</a>
+      <h1>Кабинет заявок оптовой компании</h1>
+      <p class="lead">Создайте заявку, проведите её по статусам, соберите документ и посмотрите отчёт за неделю.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <noscript><p class="demo-message">Для демо включите JavaScript.</p></noscript>
+    <p class="demo-message" id="kabinet-load-error" role="status" hidden>Демо не загрузилось. Обновите страницу.</p>
+  </div>
+
+  <div id="kabinet-app" class="wrap kabinet-app" hidden>
+    <div class="kabinet-toolbar">
+      <nav class="kabinet-nav" aria-label="Экраны кабинета">
+        <a id="kabinet-tab-orders" href="#zayavki" aria-current="page">Заявки</a>
+        <a id="kabinet-tab-board" href="#doska">Доска</a>
+        <a href="#otchet">Отчёт</a>
+      </nav>
+      <div class="kabinet-actions">
+        <a class="btn btn--small" href="#novaya">Новая заявка</a>
+        <button type="button" class="btn btn--small btn--line" id="kabinet-reset">Сбросить</button>
+      </div>
+    </div>
+
+    <section id="zayavki" class="kabinet-screen" aria-labelledby="kabinet-tab-orders" hidden>
+      <div id="kabinet-filters" class="kabinet-filters">
+        <label class="kabinet-field">
+          <span>Статус</span>
+          <select id="kabinet-filter-status"><option value="">Все</option></select>
+        </label>
+        <label class="kabinet-field">
+          <span>Покупатель</span>
+          <select id="kabinet-filter-buyer"><option value="">Все</option></select>
+        </label>
+        <label class="kabinet-field">
+          <span>Ответственный</span>
+          <select id="kabinet-filter-manager"><option value="">Все</option></select>
+        </label>
+        <label class="kabinet-field">
+          <span>Поиск</span>
+          <input type="search" id="kabinet-search" autocomplete="off" placeholder="№ или название" aria-label="Поиск по номеру или покупателю">
+        </label>
+      </div>
+      <p id="kabinet-found" class="small muted kabinet-found" role="status"></p>
+      <p id="kabinet-empty" class="kabinet-empty" hidden>Ничего не найдено.</p>
+      <table id="kabinet-orders" class="kabinet-table kabinet-orders" aria-labelledby="kabinet-tab-orders" role="table">
+        <thead role="rowgroup">
+          <tr role="row"><th scope="col">№</th><th scope="col">Дата</th><th scope="col">Покупатель</th><th scope="col" class="kabinet-numeric">Сумма</th><th scope="col">Статус</th><th scope="col">Ответственный</th></tr>
+        </thead>
+        <tbody id="kabinet-orders-body" role="rowgroup"></tbody>
+      </table>
+    </section>
+
+    <section id="doska" class="kabinet-screen" aria-labelledby="kabinet-tab-board" hidden>
+      <p class="small muted kabinet-board-note">Перетащите заявку в нужную колонку. На телефоне сначала удерживайте карточку.</p>
+      <div id="kabinet-board" class="kabinet-board" tabindex="0" role="region" aria-labelledby="kabinet-tab-board"></div>
+      <p id="kabinet-board-update" class="kabinet-sr" role="status"></p>
+    </section>
+
+    <section id="otchet" class="kabinet-screen" aria-labelledby="kabinet-report-title" hidden>
+      <h2 id="kabinet-report-title" tabindex="-1">Отчёт за неделю</h2>
+      <p class="muted kabinet-period" id="kabinet-period"></p>
+      <dl class="kabinet-report-summary">
+        <div data-report="created"><dt>Создано</dt><dd></dd></div>
+        <div data-report="shipped"><dt>Отгружено</dt><dd></dd></div>
+        <div data-report="closed"><dt>Закрыто</dt><dd></dd></div>
+        <div data-report="payment"><dt>Ждут оплату сейчас</dt><dd></dd></div>
+      </dl>
+      <section class="kabinet-report-section" aria-labelledby="kabinet-inactive-title">
+        <h3 id="kabinet-inactive-title">Без движения три дня и&nbsp;дольше</h3>
+        <ul class="kabinet-inactive" id="kabinet-inactive"></ul>
+        <p class="muted" id="kabinet-inactive-empty" hidden>Все открытые заявки обновлялись за последние три дня.</p>
+      </section>
+      <section class="kabinet-report-section" aria-labelledby="kabinet-managers-title">
+        <h3 id="kabinet-managers-title">По ответственным</h3>
+        <table class="kabinet-table kabinet-managers" aria-labelledby="kabinet-managers-title" role="table">
+          <thead role="rowgroup">
+            <tr role="row"><th scope="col">Ответственный</th><th scope="col">Создано</th><th scope="col">Отгружено</th><th scope="col">Сумма отгрузок</th></tr>
+          </thead>
+          <tbody id="kabinet-managers" role="rowgroup"></tbody>
+        </table>
+      </section>
+    </section>
+
+    <section id="novaya" class="kabinet-screen" aria-labelledby="kabinet-new-title" hidden>
+      <h2 id="kabinet-new-title" tabindex="-1">Новая заявка</h2>
+      <form id="kabinet-new-form" class="kabinet-form measure" novalidate>
+        <label class="kabinet-field">
+          <span>Покупатель</span>
+          <select id="kabinet-new-buyer" required></select>
+        </label>
+        <label class="kabinet-field">
+          <span>Ответственный</span>
+          <select id="kabinet-new-manager" required></select>
+        </label>
+        <label class="kabinet-field kabinet-full">
+          <span>Товар</span>
+          <select id="kabinet-new-item" required></select>
+        </label>
+        <label class="kabinet-field">
+          <span>Количество</span>
+          <input id="kabinet-quantity" type="number" min="1" step="1" value="1" inputmode="numeric" required aria-describedby="kabinet-new-error">
+        </label>
+        <div class="kabinet-new-total">
+          <label class="small muted" for="kabinet-estimate">Итого</label>
+          <output id="kabinet-estimate" for="kabinet-new-item kabinet-quantity"></output>
+        </div>
+        <p class="small kabinet-full" id="kabinet-new-error" role="status" hidden></p>
+        <label class="kabinet-field kabinet-full">
+          <span>Комментарий (необязательно)</span>
+          <textarea id="kabinet-new-comment" rows="3"></textarea>
+        </label>
+        <div class="kabinet-form-actions kabinet-full">
+          <button type="submit" class="btn">Создать</button>
+          <a id="kabinet-cancel" href="#zayavki">Отмена</a>
+        </div>
+      </form>
+    </section>
+
+    <section id="kabinet-order" class="kabinet-screen" aria-labelledby="kabinet-order-title" hidden>
+      <a class="small kabinet-order-back" href="#zayavki">← К заявкам</a>
+      <p id="kabinet-order-missing" tabindex="-1" hidden>Заявка не найдена.</p>
+      <div id="kabinet-order-content">
+        <h2 id="kabinet-order-title" tabindex="-1"></h2>
+        <div class="kabinet-detail">
+          <div>
+            <dl class="kabinet-order-meta">
+              <div><dt>Покупатель</dt><dd id="kabinet-order-buyer"></dd></div>
+              <div><dt>Дата</dt><dd id="kabinet-order-date"></dd></div>
+              <div><dt>Ответственный</dt><dd id="kabinet-order-manager"></dd></div>
+            </dl>
+            <label class="kabinet-field kabinet-status-field">
+              <span>Статус</span>
+              <select id="kabinet-status"></select>
+            </label>
+            <section class="kabinet-positions" aria-labelledby="kabinet-items-title">
+              <h3 id="kabinet-items-title">Позиции</h3>
+              <table class="kabinet-table kabinet-items" aria-labelledby="kabinet-items-title" role="table">
+                <thead role="rowgroup">
+                  <tr role="row"><th scope="col">Товар</th><th scope="col">Количество</th><th scope="col">Цена</th><th scope="col">Сумма</th></tr>
+                </thead>
+                <tbody id="kabinet-items" role="rowgroup"></tbody>
+              </table>
+              <p class="kabinet-order-total">Итого <strong id="kabinet-order-total"></strong></p>
+            </section>
+            <a class="btn btn--wide-mobile" id="kabinet-docs" href="/demo/dokumenty/">Собрать договор и счёт</a>
+          </div>
+          <section class="kabinet-timeline" aria-labelledby="kabinet-history-title">
+            <h3 id="kabinet-history-title">История заявки</h3>
+            <ol class="kabinet-history" id="kabinet-history"></ol>
+            <form id="kabinet-comment-form">
+              <label class="kabinet-field">
+                <span>Комментарий</span>
+                <textarea id="kabinet-comment" rows="3"></textarea>
+              </label>
+              <button class="btn btn--line btn--small" type="submit">Добавить</button>
+            </form>
+          </section>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div>
+      <p class="footer__name">Николай Чижик</p>
+      <p class="muted">Сайт не&nbsp;собирает контакты и&nbsp;ответы на&nbsp;вопросы заявки.</p>
+    </div>
+    <ul>
+      <li><a href="https://t.me/nikolai_chizhik">Telegram @nikolai_chizhik</a></li>
+      <li><a href="mailto:nikoly.chizhik@gmail.com">Почта</a></li>
+      <li><a href="/privacy/">Приватность</a></li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>
