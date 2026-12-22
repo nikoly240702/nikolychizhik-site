@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/golos-text.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script type="module" src="/assets/js/site.js"></script>
+<meta name="metrika-id" content="113168634">
+<script>
+  window.ym = window.ym || function () {
+    (window.ym.a = window.ym.a || []).push(arguments);
+  };
+  window.ym.l = Date.now();
+  window.ym(113168634, "init", {
+    clickmap: false,
+    trackLinks: false,
+    webvisor: false,
+    disableYtm: true
+  });
+</script>
+<script async src="https://mc.yandex.ru/metrika/tag.js"></script>
+
+<title>Демо: агент для заявок из почты — Николай Чижик</title>
+<meta name="description" content="Демо агента оптовой компании: письма с заявками, строки таблицы и черновики ответов на подтверждение.">
+<script type="module" src="/assets/js/demo/agent.js"></script>
+<link rel="canonical" href="https://nikolychizhik.ru/demo/agent/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Николай Чижик">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:url" content="https://nikolychizhik.ru/demo/agent/">
+<meta property="og:title" content="Демо: агент для заявок из почты — Николай Чижик">
+<meta property="og:description" content="Демо агента оптовой компании: письма с заявками, строки таблицы и черновики ответов на подтверждение.">
+</head>
+<body>
+<div class="notice-banner">
+  <div class="wrap">Демо на вымышленных данных. Это не работа для клиента.</div>
+</div>
+<header class="header">
+  <div class="wrap">
+    <a class="header__name" href="/">Николай Чижик</a>
+    <nav class="header__nav" aria-label="Разделы">
+      <a href="/#pakety">Пакеты</a>
+      <a href="/kejsy/">Кейсы</a>
+      <a href="/#voprosy">Вопросы</a>
+      <a class="btn btn--small" href="/zayavka/">Описать задачу</a>
+    </nav>
+    <a class="btn btn--small header__cta-mobile" href="/zayavka/">Описать задачу</a>
+  </div>
+</header>
+
+
+<main data-demo>
+  <div class="demo-intro band-tint">
+    <div class="wrap">
+      <a class="small" href="/agent/">← Пакет „Агент под одну рутину“</a>
+      <h1>Заявки из почты: агент разбирает, вы подтверждаете</h1>
+      <p class="lead">Агент разобрал пять писем: нашёл покупателя, товар, количество и&nbsp;срок, подготовил строку таблицы и&nbsp;черновик ответа. Проверьте и&nbsp;подтвердите. Где агент не&nbsp;уверен, решение за&nbsp;вами.</p>
+      <p class="small muted demo-agent-note">Ответы агента в&nbsp;демо подготовлены заранее. Письма никуда не&nbsp;отправляются.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <noscript><p class="demo-message">Для демо включите JavaScript.</p></noscript>
+    <p class="demo-message" id="agent-load-error" role="status" hidden>Демо не загрузилось. Обновите страницу.</p>
+  </div>
+
+  <div id="agent-app" class="wrap demo-layout demo-agent-layout" hidden>
+    <section aria-labelledby="agent-inbox-title">
+      <div class="demo-heading">
+        <h2 id="agent-inbox-title">Письма</h2>
+        <button type="button" class="btn btn--small btn--line" id="agent-reset">Сбросить</button>
+      </div>
+      <p id="agent-summary" class="small muted kabinet-found" role="status"></p>
+      <ul id="agent-inbox" class="demo-agent-inbox"></ul>
+    </section>
+
+    <article class="demo-agent-letter" aria-labelledby="agent-letter-title">
+      <div class="demo-agent-message">
+        <h2 id="agent-letter-title" tabindex="-1"></h2>
+        <div class="demo-agent-meta small muted">
+          <strong id="agent-sender"></strong>
+          <span id="agent-role"></span>
+          <time id="agent-time"></time>
+        </div>
+        <p id="agent-body"></p>
+      </div>
+
+      <div id="agent-review" class="demo-agent-stack" hidden>
+        <section class="demo-agent-evidence" aria-labelledby="agent-evidence-title">
+          <h3 id="agent-evidence-title">Что нашёл агент</h3>
+          <dl id="agent-evidence" class="kabinet-order-meta"></dl>
+        </section>
+
+        <section id="agent-uncertainty" class="demo-agent-uncertainty" aria-labelledby="agent-uncertainty-title" hidden>
+          <h3 id="agent-uncertainty-title">Агент не уверен</h3>
+          <p id="agent-reason"></p>
+          <fieldset id="agent-width" class="demo-fieldset" hidden>
+            <legend>Ширина</legend>
+            <div class="demo-tax" id="agent-width-options"></div>
+          </fieldset>
+        </section>
+
+        <div class="demo-agent-reply">
+          <h3 id="agent-draft-title">Черновик ответа</h3>
+          <div class="kabinet-field">
+            <textarea id="agent-draft" rows="6" aria-labelledby="agent-draft-title" aria-describedby="agent-hint agent-send-note"></textarea>
+          </div>
+          <p id="agent-send-note" class="small muted" hidden>В демо письмо не отправляется.</p>
+          <div id="agent-actions" class="demo-downloads">
+            <button type="button" class="btn btn--small" id="agent-confirm">Подтвердить</button>
+            <button type="button" class="btn btn--small btn--line" id="agent-reject">Отклонить</button>
+          </div>
+          <p id="agent-hint" class="small muted" role="status"></p>
+        </div>
+      </div>
+
+      <div id="agent-other" class="demo-agent-stack" hidden>
+        <p id="agent-other-note"></p>
+        <div class="demo-downloads">
+          <button type="button" class="btn btn--small" id="agent-agree">Согласен</button>
+        </div>
+      </div>
+    </article>
+
+    <div class="demo-agent-results">
+      <section aria-labelledby="agent-table-title">
+        <h2 id="agent-table-title">Таблица заявок</h2>
+        <p id="agent-empty" class="kabinet-empty">Строк пока нет. Подтвердите письмо с заявкой.</p>
+        <table id="agent-table" class="kabinet-table demo-agent-table" aria-labelledby="agent-table-title" role="table" hidden>
+          <thead role="rowgroup">
+            <tr role="row"><th scope="col">Покупатель</th><th scope="col">Товар</th><th scope="col">Количество</th><th scope="col">Срок</th><th scope="col">Подтвердил</th></tr>
+          </thead>
+          <tbody id="agent-rows" role="rowgroup"></tbody>
+        </table>
+      </section>
+
+      <section aria-labelledby="agent-journal-title">
+        <h2 id="agent-journal-title">Журнал</h2>
+        <div role="status" aria-atomic="false">
+          <ol id="agent-journal" class="kabinet-history"></ol>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div>
+      <p class="footer__name">Николай Чижик</p>
+      <p class="muted">Сайт не&nbsp;собирает контакты и&nbsp;ответы на&nbsp;вопросы заявки.</p>
+    </div>
+    <ul>
+      <li><a href="https://t.me/nikolai_chizhik">Telegram @nikolai_chizhik</a></li>
+      <li><a href="mailto:nikoly.chizhik@gmail.com">Почта</a></li>
+      <li><a href="/privacy/">Приватность</a></li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>
